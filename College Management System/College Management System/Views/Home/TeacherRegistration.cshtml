@@ -1,0 +1,160 @@
+﻿
+@{
+    ViewBag.Title = "TeacherRegistration";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teacher Registration</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #eef2f7, #dbeafe);
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        .register-card {
+            max-width: 520px;
+            margin: 60px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .register-header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: #ffffff;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .register-body {
+            padding: 30px;
+        }
+
+        label {
+            font-weight: 600;
+            color: #374151;
+        }
+
+        .form-control, .form-select {
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .btn-register {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 600;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+            .btn-register:hover {
+                background: #1e40af;
+            }
+
+        .note {
+            text-align: center;
+            font-size: 13px;
+            color: #6b7280;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-card">
+
+        <!-- Header -->
+        <div class="register-header">
+            <h3>Teacher Registration</h3>
+            <small>College Management System</small>
+        </div>
+
+        <!-- Form -->
+        <div class="register-body">
+            <form method="post" enctype="multipart/form-data">
+
+                <div class="mb-3">
+                    <label>Full Name *</label>
+                    <input type="text" name="name" class="form-control" required placeholder="Enter teacher name">
+                </div>
+
+                <div class="mb-3">
+                    <label>Teacher ID *</label>
+                    <input type="text" name="teacherid" class="form-control" required placeholder="Enter employee ID">
+                </div>
+
+                <div class="mb-3">
+                    <label>Department *</label>
+                    <select name="department" class="form-select" required>
+                        <option value="">Select Department</option>
+                        <option>Computer Science</option>
+                        <option>Mechanical</option>
+                        <option>Electrical</option>
+                        <option>Civil</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Designation *</label>
+                    <select name="designation" class="form-select" required>
+                        <option value="">Select Designation</option>
+                        <option>Lecturer</option>
+                        <option>Assistant Professor</option>
+                        <option>Professor</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label>Mobile Number *</label>
+                    <input type="tel" name="mobile" class="form-control" required placeholder="Enter mobile number">
+                </div>
+
+                <div class="mb-3">
+                    <label>Email Address *</label>
+                    <input type="email" name="email" class="form-control" required placeholder="Enter email">
+                </div>
+                <div class="mb-3">
+                    <label>Password *</label>
+                    <input type="password" name="password" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label>Confirm Password *</label>
+                    <input type="password" name="confirmpass" class="form-control" required>
+                </div>
+
+                <div class="mb-4">
+                    <label>Qualification *</label>
+                    <input type="text" name="qualification" class="form-control" required placeholder="e.g. M.Tech / Ph.D">
+                </div>
+                <div class="form-group">
+                    <label for="photo">Profile Photo *</label>
+                    <input type="file" name="photo" accept="image/*" required>
+                </div>
+
+                <button type="submit" class="btn btn-register w-100">
+                    Register Teacher
+                </button>
+
+                <p class="note">
+                    Teacher details will be verified and approved by the administrator.
+                </p>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
+
+

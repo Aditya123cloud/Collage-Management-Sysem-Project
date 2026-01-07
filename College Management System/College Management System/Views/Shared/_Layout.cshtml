@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #007bff;
+        }
+
+        /* ===== BACKGROUND FIX (ADDED) ===== */
+        body {
+            background-color: #333;
+            background-image: url('../../content/images/whatsapp image 2025-12-14 at 6.58.06 pm.jpeg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .main-card {
+            padding: 25px 30px;
+            border-radius: 12px;
+            width: 500px;
+            margin: 20px auto;
+            /* transparent background */
+            background: rgba(255, 255, 255, 0.1);
+            /* glass effect */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            /* depth */
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+
+        .app-navbar {
+            box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+            padding: .65rem 1rem;
+            background: linear-gradient(90deg,#0d6efd,#0b5ed7);
+            color: #fff;
+        }
+
+        /* ===== FOOTER (ADDED) ===== */
+        .app-footer {
+            width: 100%;
+            background: linear-gradient(90deg,#0b5ed7,#0d6efd);
+            color: #fff;
+            margin-top: 80px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,.25);
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .footer-center {
+            opacity: .9;
+        }
+
+        body.dark-mode .app-footer {
+            background: linear-gradient(90deg,#0b1220,#0f1724);
+        }
+
+        @@media (max-width: 768px) {
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+                gap: 6px;
+            }
+        }
+        /*.hero {
+            height: 90vh;
+            background: linear-gradient( rgba(0,0,0,0.20),*/ /* dark overlay */
+        /*rgba(0,0,0,0.50) ), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+
+        }*/
+        .hero {
+            position: relative;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+            /* 🔹 Background image (LESS BLUR) */
+            .hero::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover no-repeat;
+                filter: blur(3px); /* 👈 pehle 6px tha, ab kam */
+                transform: scale(1.05); /* edges hide */
+                z-index: 1;
+            }
+
+            /* 🔹 Overlay (LIGHTER) */
+            .hero::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: rgba(0,0,0,0.35); /* 👈 pehle 0.6 tha */
+                z-index: 2;
+            }
+
+            /* 🔹 Content sharp */
+            .hero > * {
+                position: relative;
+                z-index: 3;
+            }
+
+
+            .hero h1 {
+                font-size: 3rem;
+                font-weight: 700;
+                opacity: 0.9;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+                opacity: 0.8;
+            }
+        /* ===== LOGO STYLE (ADDED) ===== */
+        .app-logo {
+            width: 50px; /* logo size */
+            height: 50px;
+            object-fit: cover; /* image distort nahi hogi */
+            border-radius: 50%; /* round logo look */
+            background: rgba(255,255,255,0.9);
+            padding: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR (UNCHANGED) -->
+    <nav class="app-navbar d-flex align-items-center justify-content-between position-relative">
+        <div>
+            @*<button id="menuToggle" class="btn btn-light fw-bold">☰ Menu</button>*@
+            <img src="~/Content/images/WhatsApp Image 2025-12-14 at 5.55.45 PM.jpeg" class="app-logo" />
+        </div>
+
+        <div class="d-flex gap-3 align-items-center">
+            @*<span class="text-light">Guest</span>
+                <button id="darkModeToggle" class="btn btn-outline-light btn-sm">🌙 Dark</button>*@
+
+            <div class="dropdown">
+                <a class="btn btn-outline-light btn-sm dropdown-toggle" data-bs-toggle="dropdown">Login</a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="/Admin/Login">Admin Login</a></li>
+                    <li><a class="dropdown-item" href="/home/teacherlogin">Teacher Login</a></li>
+                    <li><a class="dropdown-item" href="/home/StudentLogin">Student Login</a></li>
+                </ul>
+            </div>
+
+            <div class="dropdown">
+                <a class="btn btn-outline-light btn-sm dropdown-toggle" data-bs-toggle="dropdown">Register</a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="/home/teacherregistration">Teacher Registration</a></li>
+                    <li><a class="dropdown-item" href="/home/registration">Student Registration</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-card">
+        @RenderBody()
+    </main>
+
+    <!-- ===== FOOTER (ADDED) ===== -->
+    <footer class="app-footer">
+        <div class="footer-inner">
+            <div>© @DateTime.Now.Year College Management System</div>
+            <div class="footer-center">Students • Teachers • Attendance • Records</div>
+            <div>Designed by <strong>Aditya</strong></div>
+        </div>
+    </footer>
+
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+
+</body>
+</html>

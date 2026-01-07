@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|c:\\users\\adity\\onedrive\\desktop\\core diploma\\college management system2\\college management system\\college management system\\views\\student\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\teacher\\takeattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\takeattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\teacherregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\teacherregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\studentlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\studentlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\forgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\forgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\home\\teacherlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\teacherlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\teachermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\teachermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\attendancereports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\attendancereports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\shared\\_adminlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_adminlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\admin\\studentmanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\studentmanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\student\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\shared\\_studentlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_studentlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\teacher\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\shared\\_teacherlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_teacherlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\college management system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:50:39.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwBcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:50:39.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\StudentLogin.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\StudentLogin.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\StudentLogin.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\StudentLogin.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T07:58:41.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherRegistration.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\TeacherRegistration.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\TeacherRegistration.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\TeacherRegistration.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\TeacherRegistration.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAQwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T06:11:03.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Attendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Attendance.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Attendance.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Attendance.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Attendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TakeAttendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAADwvxEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAjwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:50:39.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Forgot.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Forgot.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Forgot.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Forgot.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Forgot.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAAMoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAYwIUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:50:38.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TeacherManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\TeacherManagement.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\TeacherManagement.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\TeacherManagement.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\TeacherManagement.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:17:09.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeacherLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\TeacherLogin.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\TeacherLogin.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\TeacherLogin.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\TeacherLogin.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T08:08:33.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Registration.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Registration.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Home\\Registration.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Registration.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAgwMMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:13:58.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:08:53.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AttendanceReports.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\AttendanceReports.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\AttendanceReports.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\AttendanceReports.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\AttendanceReports.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:18:17.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_AdminLayoutPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\StudentManagement.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\StudentManagement.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Admin\\StudentManagement.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\StudentManagement.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:15:14.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Studentinfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:38.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Student\\Dashboard.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:38.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Profile.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Profile.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:38.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_StudentLayoutPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:38.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Logout.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Teacher\\Logout.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_TeacherLayoutPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:38.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\adity\\OneDrive\\Desktop\\core diploma\\College Management System2\\College Management System\\College Management System\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:50:39.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

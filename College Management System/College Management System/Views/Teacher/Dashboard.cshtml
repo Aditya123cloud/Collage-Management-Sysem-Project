@@ -1,0 +1,56 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/_TeacherLayoutPage.cshtml";
+}
+
+<div class="container">
+<!-- Dashboard Cards -->
+<div class="row g-4">
+
+    <!-- Student Management -->
+    <div class="col-sm-4">
+        <div class="card card-box text-center p-4">
+            <div class="icon mb-3">👥</div>
+            <h5 class="card-title">Teacher info</h5>
+            <p class="card-text text-muted">
+                View your personal and academic details
+            </p>
+            <a href="/teacher/profile" class="btn btn-primary">
+                View Info
+            </a>
+        </div>
+    </div>
+
+    <!-- Take Attendance -->
+    <div class="col-sm-4">
+        <div class="card card-box text-center p-4">
+            <div class="icon mb-3">📝</div>
+            <h5 class="card-title">Take Attendance</h5>
+            <p class="card-text text-muted">
+                Mark student attendance
+            </p>
+            <a href="/teacher/takeattendance" class="btn btn-success">
+                Take Attendance
+            </a>
+        </div>
+    </div>
+
+    <!-- Logout -->
+    <div class="col-sm-4">
+        <div class="card card-box text-center p-4">
+            <div class="icon mb-3">🚪</div>
+            <h5 class="card-title">Logout</h5>
+            <p class="card-text text-muted">
+                Securely logout from dashboard
+            </p>
+            <a href="/home/index" class="btn btn-danger">
+                Logout
+            </a>
+        </div>
+    </div>
+    </div>
+    </div>
+
+
+

@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/all.min.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+    <style>
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .dashboard-title {
+            font-weight: bold;
+        }
+
+        .card-box {
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+            .card-box:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            }
+
+        .icon {
+            font-size: 40px;
+        }
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .profile-card {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #0d6efd;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #555;
+        }
+        body {
+            background: #e9edf3;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        /* Main Card */
+        .attendance-wrapper {
+            max-width: 900px;
+            margin: 70px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .attendance-header {
+            background: linear-gradient(135deg,#1e3a8a,#2563eb);
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+        }
+
+            .attendance-header h3 {
+                margin: 0;
+                font-weight: 600;
+                letter-spacing: 1px;
+            }
+
+        /* Stat Cards */
+        .stat-box {
+            background: #f9fafb;
+            border-radius: 14px;
+            padding: 25px 15px;
+            text-align: center;
+            box-shadow: inset 0 0 0 1px #e5e7eb;
+        }
+
+            .stat-box h2 {
+                margin: 0;
+                font-size: 36px;
+                font-weight: 700;
+            }
+
+            .stat-box p {
+                margin-top: 8px;
+                font-weight: 600;
+                color: #4b5563;
+            }
+
+        /* Colors */
+        .total {
+            color: #2563eb;
+        }
+
+        .present {
+            color: #16a34a;
+        }
+
+        .absent {
+            color: #dc2626;
+        }
+
+        /* Percentage Ring */
+        .percent-ring {
+            width: 190px;
+            height: 190px;
+            margin: 40px auto 10px;
+            border-radius: 50%;
+            background: conic-gradient(#22c55e 82%, #e5e7eb 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .percent-ring span {
+                width: 135px;
+                height: 135px;
+                border-radius: 50%;
+                background: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 32px;
+                font-weight: 700;
+                color: #111827;
+            }
+
+        /* Footer Note */
+        .attendance-note {
+            text-align: center;
+            font-size: 13px;
+            color: #6b7280;
+            padding-bottom: 25px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+
+        <!-- Dashboard Heading -->
+        <div class="text-center mb-4">
+            <h2 class="dashboard-title">🎓 Student Dashboard</h2>
+            <p class="text-muted">Welcome Student</p>
+            <hr />
+        </div>
+    </div>
+    <div>
+        @RenderBody()
+    </div>
+    <!-- FOOTER START -->
+    <footer class="bg-dark text-light mt-5 h-75">
+        <div class="container py-4">
+            <div class="row">
+
+                <!-- College Info -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">🎓 Student Portal</h5>
+                    <p class="small text-muted">
+                        Student dashboard for managing profile, attendance,
+                        assignments and academic activities.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="/student/studentinfo" class="text-light text-decoration-none">Student Info</a></li>
+                        <li><a href="/student/attendance" class="text-light text-decoration-none">Attendance</a></li>
+                        <li><a href="/home/index" class="text-light text-decoration-none">Logout</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Contact</h5>
+                    <p class="small mb-1">📍 College Campus, India</p>
+                    <p class="small mb-1">📞 +91 9876543210</p>
+                    <p class="small">✉ support@studentportal.com</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-center py-2 border-top border-secondary small">
+            © 2026 Student Dashboard | All Rights Reserved
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/all.min.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background: #e9edf3;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        .dashboard-title {
+            font-weight: bold;
+        }
+
+        .card-box {
+            border-radius: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            width: 90%;
+            max-width: 500px;
+        }
+
+            .card-box:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            }
+
+        .icon {
+            font-size: 42px;
+        }
+
+        .admin-wrapper {
+            max-width: 1200px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        @RenderBody()
+    </div>
+</body>
+</html>

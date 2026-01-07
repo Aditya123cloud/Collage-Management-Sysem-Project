@@ -1,0 +1,42 @@
+﻿@{
+    ViewBag.Title = "Forgot";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5" style="max-width:420px">
+    <div class="card shadow">
+        <div class="card-header bg-warning text-white text-center">
+            <h4>Create New Password</h4>
+        </div>
+
+        <div class="card-body">
+
+            @if (ViewBag.Msg != null)
+            {
+                <div class="alert alert-info">@ViewBag.Msg</div>
+            }
+
+            @using (Html.BeginForm("Forgot", "Home", FormMethod.Post))
+            {
+                <div class="mb-3">
+                    <label>Registered Email</label>
+                    <input type="email" name="email" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label>New Password</label>
+                    <input type="password" name="password" class="form-control" minlength="8" required />
+                </div>
+
+                <div class="mb-3">
+                    <label>Confirm Password</label>
+                    <input type="password" name="confirm" class="form-control" required />
+                </div>
+
+                <button class="btn btn-warning w-100">Set Password</button>
+            }
+
+            <a href="/Home/studentlogin" class="d-block text-center mt-3">⬅ Back to Login</a>
+        </div>
+    </div>
+</div>

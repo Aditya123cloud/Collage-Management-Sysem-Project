@@ -1,0 +1,121 @@
+﻿
+
+
+
+@model System.Data.DataTable
+
+@{
+    ViewBag.Title = "Teacher Management";
+    Layout = "~/Views/Shared/_AdminLayoutPage.cshtml";
+}
+
+<!-- HEADING -->
+<div class="heading-container text-center my-4 p-4 rounded shadow">
+    <h2 class="mb-1 text-white">
+        <i class="bi bi-person-badge-fill"></i> Teacher Management
+    </h2>
+    <p class="subtitle mb-0">All registered teachers details</p>
+</div>
+
+<!-- ✅ TEACHER COUNT BOX (ADDED) -->
+<div class="count-box mx-auto mb-4 text-center shadow">
+    <h6 class="mb-1">Total Teachers</h6>
+    <h2 class="mb-0">@Model.Rows.Count</h2>
+</div>
+
+<!-- TABLE -->
+<div class="table-responsive table-wrapper mx-auto">
+    <table class="table table-hover table-bordered table-striped shadow-lg rounded">
+        <thead class="table-dark text-center">
+            <tr>
+                <th>ID</th>
+                <th>Department</th>
+                <th>Full Name</th>
+                <th>Mobile</th>
+                <th>Email</th>
+                <th>Qualification</th>
+                <th>Profile</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Rows.Count > 0)
+            {
+                foreach (System.Data.DataRow row in Model.Rows)
+                {
+                    <tr>
+                        <td>@row["TeacherID"]</td>
+                        <td>@row["Department"]</td>
+                        <td>@row["FullName"]</td>
+                        <td>@row["MobileNumber"]</td>
+                        <td>@row["Email"]</td>
+                        <td>@row["Qualification"]</td>
+                        <td class="text-center">
+                            @if (row["Profile"] != DBNull.Value)
+                            {
+                                <img src="~/Content/profile/@row["Profile"]"
+                                     width="50"
+                                     height="50"
+                                     class="rounded-circle border" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">No Image</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr>
+                    <td colspan="7" class="text-center text-danger">
+                        No teacher records found
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<style>
+    .heading-container {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+
+    .subtitle {
+        color: #cbd5f5;
+        font-size: 14px;
+    }
+
+    /* 🔹 TEACHER COUNT BOX */
+    .count-box {
+        max-width: 220px;
+        background: linear-gradient(135deg, #16a34a, #22c55e);
+        color: white;
+        border-radius: 14px;
+        padding: 18px 10px;
+    }
+
+        .count-box h6 {
+            font-size: 14px;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        .count-box h2 {
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+    .table-wrapper {
+        max-width: 1200px;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f1f5f9;
+        transition: 0.2s;
+    }
+</style>
+

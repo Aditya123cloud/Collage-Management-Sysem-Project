@@ -1,0 +1,58 @@
+﻿
+@{
+    ViewBag.Title = "Profile";
+    Layout = "~/Views/Shared/_TeacherLayoutPage.cshtml";
+}
+
+@foreach (System.Data.DataRow row in ViewBag.user.Rows)
+{
+    <div class="container py-5">
+
+        <div class="card profile-card shadow">
+            <div class="card-header bg-primary text-white text-center">
+                <h4>👨‍🎓 Teacher Information</h4>
+            </div>
+
+            <div class="card-body">
+
+                <!-- Profile Section -->
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-4 text-center">
+                        <img src="~/Content/profile/@row["Profile"]"
+                             alt="Student Photo"
+                             class="profile-img mb-2">
+                        <h5 class="mt-2">@row["FullName"]</h5>
+                        <span class="badge bg-success">Active</span>
+                    </div>
+
+                    <div class="col-md-8">
+                        <div class="row mb-2">
+                            <div class="col-sm-5 info-label">Teacher ID:</div>
+                            <div class="col-sm-7">@row["TeacherID"]</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-sm-5 info-label">Department:</div>
+                            <div class="col-sm-7">@row["Department"]</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-sm-5 info-label">Designation:</div>
+                            <div class="col-sm-7">@row["Designation"]</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-sm-5 info-label">Email:</div>
+                            <div class="col-sm-7">@row["Email"]</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-sm-5 info-label">Mobile:</div>
+                            <div class="col-sm-7">@row["MobileNumber"]</div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+            </div>
+        </div>
+    </div>
+}
+

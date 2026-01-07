@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/all.min.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background: #e9edf3;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        .dashboard-title {
+            font-weight: bold;
+        }
+        .card-box {
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            border-radius: 15px;
+        }
+
+            .card-box:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            }
+
+        .icon {
+            font-size: 40px;
+        }
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .profile-card {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #0d6efd;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #555;
+        }
+        [9:28 pm, 13/12/2025] Aditya Maddheshiya: body {
+            background: #e9edf3;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        /* Main Card */
+        .attendance-wrapper {
+            max-width: 900px;
+            margin: 70px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .attendance-header {
+            background: linear-gradient(135deg,#1e3a8a,#2563eb);
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+        }
+
+            .attendance-header h3 {
+                margin: 0;
+                font-weight: 600;
+                letter-spacing: 1px;
+            }
+
+        
+        body {
+            background: #eef2f7;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        .attendance-card {
+            max-width: 1000px;
+            margin: 50px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .attendance-header {
+            background: linear-gradient(135deg,#1e3a8a,#2563eb);
+            color: #fff;
+            padding: 22px;
+            text-align: center;
+        }
+
+            .attendance-header h3 {
+                margin: 0;
+                letter-spacing: 1px;
+            }
+
+        .table thead {
+            background: #f1f5f9;
+        }
+
+        .table th, .table td {
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .status-present {
+            color: #16a34a;
+            font-weight: 600;
+        }
+
+        .status-absent {
+            color: #dc2626;
+            font-weight: 600;
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 13px;
+            color: #6b7280;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+
+        <!-- Dashboard Heading -->
+        <div class="text-center mb-4">
+            <h2 class="dashboard-title">👨‍🏫 Teacher Dashboard</h2>
+            <p class="text-muted">Welcome Teacher</p>
+            <hr />
+        </div>
+    </div>
+
+    <div>
+        @RenderBody()
+    </div>
+    <!-- FOOTER START -->
+    <footer class="bg-dark text-light mt-5 h-75">
+        <div class="container py-4">
+            <div class="row">
+
+                <!-- College Info -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">👨‍🏫 Teacher Portal</h5>
+                    <p class="small text-muted">
+                        Student dashboard for managing profile, attendance,
+                        assignments and academic activities.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="/teacher/profile" class="text-light text-decoration-none">Teacher Info</a></li>
+                        <li><a href="/teacher/takeattendance" class="text-light text-decoration-none">Take Attendance</a></li>
+                        <li><a href="/home/index" class="text-light text-decoration-none">Logout</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">Contact</h5>
+                    <p class="small mb-1">📍 College Campus, India</p>
+                    <p class="small mb-1">📞 +91 9876543210</p>
+                    <p class="small">✉ support@studentportal.com</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-center py-2 border-top border-secondary small">
+            © 2026 Student Dashboard | All Rights Reserved
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+</body>
+</html>

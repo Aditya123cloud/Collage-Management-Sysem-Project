@@ -1,0 +1,41 @@
+﻿@{
+    ViewBag.Title = "Attendance";
+    Layout = "~/Views/Shared/_StudentLayoutPage.cshtml";
+}
+
+<div class="container py-4">
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="stat-box bg-light text-center p-4 shadow">
+                <h2>@ViewBag.TotalDays</h2>
+                <p>Total Working Days</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-box bg-success text-white text-center p-4 shadow">
+                <h2>@ViewBag.PresentDays</h2>
+                <p>Days Present</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-box bg-danger text-white text-center p-4 shadow">
+                <h2>@ViewBag.AbsentDays</h2>
+                <p>Days Absent</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center my-4">
+        <div style="font-size:40px;font-weight:bold;">
+            @ViewBag.Percentage%
+        </div>
+        <p>Attendance Percentage</p>
+    </div>
+
+    <p class="text-center text-muted">
+        Attendance calculated from total working days.
+    </p>
+</div>

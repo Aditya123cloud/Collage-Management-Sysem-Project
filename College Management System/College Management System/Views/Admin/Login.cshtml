@@ -1,0 +1,59 @@
+﻿
+
+
+@{
+    ViewBag.Title = "Admin Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+
+    <div class="card login-card p-4" style="max-width:420px; width:100%;">
+        <div class="card-body">
+
+            <h3 class="text-center mb-4">🔐 Admin Login</h3>
+
+            <!-- ADMIN LOGIN FORM -->
+            <form method="post" action="/Admin/Login">
+
+                <div class="mb-3">
+                    <label class="form-label">Username</label>
+                    <input type="text"
+                           name="username"
+                           class="form-control"
+                           placeholder="Enter admin username"
+                           required />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password"
+                           name="password"
+                           class="form-control"
+                           placeholder="Enter password"
+                           required />
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+                    <a href="/Home/ForgotPassword" class="text-decoration-none">
+                        Forgot Password?
+                    </a>
+                </div>
+
+                <button type="submit" class="btn btn-danger w-100">
+                    Login
+                </button>
+
+            </form>
+
+            <hr>
+
+            <!-- NO SIGN UP FOR ADMIN -->
+            <div class="text-center text-muted" style="font-size:14px;">
+                Admin account is created by system only
+            </div>
+
+        </div>
+    </div>
+
+</div>

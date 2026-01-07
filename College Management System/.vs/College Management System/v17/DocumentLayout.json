@@ -1,0 +1,355 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\College Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\teacher\\takeattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\takeattendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\shared\\_teacherlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_teacherlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\student\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\shared\\_studentlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_studentlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\teacher\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\teacher\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\student\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\student\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|d:\\college management system\\college management system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\shared\\_adminlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_adminlayoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|D:\\College Management System\\college management system\\views\\home\\forgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D6E6DB4-C957-48D3-9857-B7DB6C5287F9}|College Management System\\College Management System.csproj|solutionrelative:college management system\\views\\home\\forgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Studentinfo.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Studentinfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T15:34:38.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\TeacherController.cs",
+              "ToolTip": "D:\\College Management System\\College Management System\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:02:08.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Student\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Dashboard.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Student\\Dashboard.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Dashboard.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T15:12:25.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_TeacherLayoutPage.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_TeacherLayoutPage.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T11:02:50.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_StudentLayoutPage.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_StudentLayoutPage.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T11:01:32.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Teacher\\Profile.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Profile.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Teacher\\Profile.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Profile.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:58:00.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TakeAttendance.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\TakeAttendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:57:26.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Dashboard.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:55:01.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\College Management System\\College Management System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T07:43:15.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Attendance.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Student\\Attendance.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Student\\Attendance.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Student\\Attendance.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Student\\Attendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T15:35:11.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Teacher\\Logout.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Teacher\\Logout.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Teacher\\Logout.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Teacher\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:58:33.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_AdminLayoutPage.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_AdminLayoutPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T11:03:04.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Home\\Registration.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Registration.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Home\\Registration.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Registration.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T09:23:34.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T07:46:35.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\College Management System\\College Management System\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:01:04.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "College Management System\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\College Management System\\College Management System\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "College Management System\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:02:22.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T11:16:50.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T10:56:08.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Forgot.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Home\\Forgot.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Home\\Forgot.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Home\\Forgot.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Home\\Forgot.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T10:18:27.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\College Management System\\College Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "College Management System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\College Management System\\College Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "College Management System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T07:50:10.553Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
